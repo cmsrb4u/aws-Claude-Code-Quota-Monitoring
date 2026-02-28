@@ -1,0 +1,67 @@
+{
+  "policies": [
+    {
+      "policy_type": "default",
+      "identifier": "default",
+      "monthly_token_limit": 225000000,
+      "daily_token_limit": 8000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "Default policy for all users without specific policies"
+    },
+    {
+      "policy_type": "group",
+      "identifier": "engineering",
+      "monthly_token_limit": 500000000,
+      "daily_token_limit": 20000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "Engineering team with higher limits"
+    },
+    {
+      "policy_type": "group",
+      "identifier": "sales",
+      "monthly_token_limit": 300000000,
+      "daily_token_limit": 10000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "Sales team with moderate limits"
+    },
+    {
+      "policy_type": "group",
+      "identifier": "marketing",
+      "monthly_token_limit": 250000000,
+      "daily_token_limit": 8000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "Marketing team"
+    },
+    {
+      "policy_type": "group",
+      "identifier": "executive",
+      "monthly_token_limit": 1000000000,
+      "daily_token_limit": 50000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "Executive team with highest limits"
+    },
+    {
+      "policy_type": "user",
+      "identifier": "john.doe@company.com",
+      "monthly_token_limit": 500000000,
+      "daily_token_limit": 20000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "John Doe - Engineering lead"
+    },
+    {
+      "policy_type": "user",
+      "identifier": "jane.smith@company.com",
+      "monthly_token_limit": 300000000,
+      "daily_token_limit": 10000000,
+      "enforcement_mode": "alert",
+      "enabled": true,
+      "description": "Jane Smith - Sales manager"
+    }
+  ]
+}

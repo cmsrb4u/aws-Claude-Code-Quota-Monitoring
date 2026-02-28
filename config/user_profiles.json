@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "email": "john.doe@company.com",
+      "name": "John Doe",
+      "groups": ["engineering"],
+      "department": "Engineering",
+      "role": "Lead Engineer"
+    },
+    {
+      "email": "jane.smith@company.com",
+      "name": "Jane Smith",
+      "groups": ["sales"],
+      "department": "Sales",
+      "role": "Sales Manager"
+    },
+    {
+      "email": "bob.marketing@company.com",
+      "name": "Bob Marketing",
+      "groups": ["marketing"],
+      "department": "Marketing",
+      "role": "Marketing Specialist"
+    },
+    {
+      "email": "alice.exec@company.com",
+      "name": "Alice Executive",
+      "groups": ["executive"],
+      "department": "Executive",
+      "role": "CEO"
+    },
+    {
+      "email": "team.member@company.com",
+      "name": "Team Member",
+      "groups": ["engineering"],
+      "department": "Engineering",
+      "role": "Developer"
+    }
+  ]
+}
